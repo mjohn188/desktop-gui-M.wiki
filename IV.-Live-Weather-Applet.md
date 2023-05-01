@@ -9,7 +9,7 @@ Upon first opening the Live Weather Applet, you will be presented with a prompt 
 
 1. Click on the text entry box.
 2. Begin entering the name of the city you wish to locate detailed weather conditions for. A complete entry contains a city, punctuated with a comma, followed by the city's country code (state and province codes are not supported), though a complete entry is not required for the applet to function.
-3. When the list becomes populated with city names, click on the name of your desired city.
+3. When the list becomes populated with city names, click on the name of your desired city. Weather conditions for that city will appear.
 4. Clear the text box and enter a new city for updated conditions for that city if desired.
 
 ## 3. Variable Temperature Simulation
